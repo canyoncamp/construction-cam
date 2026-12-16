@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Church Construction Live View</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body { margin: 0; background: #111; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+        img { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+    <img id="cam" alt="Construction Progress">
+    <script>
+        document.getElementById('cam').src = 'latest.jpg?t=' + new Date().getTime();
+    </script>
+</body>
+</html>
